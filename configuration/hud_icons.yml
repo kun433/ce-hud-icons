@@ -1,0 +1,38 @@
+# HUD 图标与面板 —— CraftEngine 图像配置
+#
+# 这些条目会在客户端字体 hud:hud 中注册字形：
+#   <image:hud:clock>          金色时钟
+#   <image:hud:location>       银色定位徽章（红色标记条）
+#   <image:hud:weather_rain>   白色云朵（雨天）
+#   <image:hud:panel_left>     19px 圆角面板左端
+#   <image:hud:panel_mid>      19px 面板中段（可重复平铺）
+#   <image:hud:panel_right>    19px 圆角面板右端
+#
+# height / ascent 说明：
+#   图标按 16px 原尺寸渲染，垂直中心与 9px 原版文字对齐（ascent 11）。
+#   面板字形 16px（2 的幂，advance 稳定），ascent 11；
+#   BossBar 文字在 y=3，面板从屏幕顶边 y=0 开始。
+#   所有贴图均按 1:1 像素绘制，不要开启平滑/缩放。
+
+images:
+  # ---- 图标 16×16 ----
+  hud:clock:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/clock.png
+    char: '\ue000'
+
+  hud:location:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/location.png
+    char: '\ue001'
+
+  hud:weather_rain:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/weather.png
+    char: '\ue002'

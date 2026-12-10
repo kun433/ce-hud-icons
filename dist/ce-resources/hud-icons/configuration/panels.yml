@@ -1,0 +1,1270 @@
+# 整块预渲染面板字形：宽度 40..400，每 2px 一张。
+# 插件按面板宽度选 char；不要手工改 char，否则插件对不上。
+
+images:
+  hud:panel_040:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_040.png
+    char: '\ue200'
+
+  hud:panel_042:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_042.png
+    char: '\ue201'
+
+  hud:panel_044:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_044.png
+    char: '\ue202'
+
+  hud:panel_046:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_046.png
+    char: '\ue203'
+
+  hud:panel_048:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_048.png
+    char: '\ue204'
+
+  hud:panel_050:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_050.png
+    char: '\ue205'
+
+  hud:panel_052:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_052.png
+    char: '\ue206'
+
+  hud:panel_054:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_054.png
+    char: '\ue207'
+
+  hud:panel_056:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_056.png
+    char: '\ue208'
+
+  hud:panel_058:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_058.png
+    char: '\ue209'
+
+  hud:panel_060:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_060.png
+    char: '\ue20a'
+
+  hud:panel_062:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_062.png
+    char: '\ue20b'
+
+  hud:panel_064:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_064.png
+    char: '\ue20c'
+
+  hud:panel_066:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_066.png
+    char: '\ue20d'
+
+  hud:panel_068:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_068.png
+    char: '\ue20e'
+
+  hud:panel_070:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_070.png
+    char: '\ue20f'
+
+  hud:panel_072:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_072.png
+    char: '\ue210'
+
+  hud:panel_074:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_074.png
+    char: '\ue211'
+
+  hud:panel_076:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_076.png
+    char: '\ue212'
+
+  hud:panel_078:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_078.png
+    char: '\ue213'
+
+  hud:panel_080:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_080.png
+    char: '\ue214'
+
+  hud:panel_082:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_082.png
+    char: '\ue215'
+
+  hud:panel_084:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_084.png
+    char: '\ue216'
+
+  hud:panel_086:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_086.png
+    char: '\ue217'
+
+  hud:panel_088:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_088.png
+    char: '\ue218'
+
+  hud:panel_090:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_090.png
+    char: '\ue219'
+
+  hud:panel_092:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_092.png
+    char: '\ue21a'
+
+  hud:panel_094:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_094.png
+    char: '\ue21b'
+
+  hud:panel_096:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_096.png
+    char: '\ue21c'
+
+  hud:panel_098:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_098.png
+    char: '\ue21d'
+
+  hud:panel_100:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_100.png
+    char: '\ue21e'
+
+  hud:panel_102:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_102.png
+    char: '\ue21f'
+
+  hud:panel_104:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_104.png
+    char: '\ue220'
+
+  hud:panel_106:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_106.png
+    char: '\ue221'
+
+  hud:panel_108:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_108.png
+    char: '\ue222'
+
+  hud:panel_110:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_110.png
+    char: '\ue223'
+
+  hud:panel_112:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_112.png
+    char: '\ue224'
+
+  hud:panel_114:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_114.png
+    char: '\ue225'
+
+  hud:panel_116:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_116.png
+    char: '\ue226'
+
+  hud:panel_118:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_118.png
+    char: '\ue227'
+
+  hud:panel_120:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_120.png
+    char: '\ue228'
+
+  hud:panel_122:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_122.png
+    char: '\ue229'
+
+  hud:panel_124:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_124.png
+    char: '\ue22a'
+
+  hud:panel_126:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_126.png
+    char: '\ue22b'
+
+  hud:panel_128:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_128.png
+    char: '\ue22c'
+
+  hud:panel_130:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_130.png
+    char: '\ue22d'
+
+  hud:panel_132:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_132.png
+    char: '\ue22e'
+
+  hud:panel_134:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_134.png
+    char: '\ue22f'
+
+  hud:panel_136:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_136.png
+    char: '\ue230'
+
+  hud:panel_138:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_138.png
+    char: '\ue231'
+
+  hud:panel_140:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_140.png
+    char: '\ue232'
+
+  hud:panel_142:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_142.png
+    char: '\ue233'
+
+  hud:panel_144:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_144.png
+    char: '\ue234'
+
+  hud:panel_146:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_146.png
+    char: '\ue235'
+
+  hud:panel_148:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_148.png
+    char: '\ue236'
+
+  hud:panel_150:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_150.png
+    char: '\ue237'
+
+  hud:panel_152:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_152.png
+    char: '\ue238'
+
+  hud:panel_154:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_154.png
+    char: '\ue239'
+
+  hud:panel_156:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_156.png
+    char: '\ue23a'
+
+  hud:panel_158:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_158.png
+    char: '\ue23b'
+
+  hud:panel_160:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_160.png
+    char: '\ue23c'
+
+  hud:panel_162:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_162.png
+    char: '\ue23d'
+
+  hud:panel_164:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_164.png
+    char: '\ue23e'
+
+  hud:panel_166:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_166.png
+    char: '\ue23f'
+
+  hud:panel_168:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_168.png
+    char: '\ue240'
+
+  hud:panel_170:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_170.png
+    char: '\ue241'
+
+  hud:panel_172:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_172.png
+    char: '\ue242'
+
+  hud:panel_174:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_174.png
+    char: '\ue243'
+
+  hud:panel_176:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_176.png
+    char: '\ue244'
+
+  hud:panel_178:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_178.png
+    char: '\ue245'
+
+  hud:panel_180:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_180.png
+    char: '\ue246'
+
+  hud:panel_182:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_182.png
+    char: '\ue247'
+
+  hud:panel_184:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_184.png
+    char: '\ue248'
+
+  hud:panel_186:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_186.png
+    char: '\ue249'
+
+  hud:panel_188:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_188.png
+    char: '\ue24a'
+
+  hud:panel_190:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_190.png
+    char: '\ue24b'
+
+  hud:panel_192:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_192.png
+    char: '\ue24c'
+
+  hud:panel_194:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_194.png
+    char: '\ue24d'
+
+  hud:panel_196:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_196.png
+    char: '\ue24e'
+
+  hud:panel_198:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_198.png
+    char: '\ue24f'
+
+  hud:panel_200:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_200.png
+    char: '\ue250'
+
+  hud:panel_202:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_202.png
+    char: '\ue251'
+
+  hud:panel_204:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_204.png
+    char: '\ue252'
+
+  hud:panel_206:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_206.png
+    char: '\ue253'
+
+  hud:panel_208:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_208.png
+    char: '\ue254'
+
+  hud:panel_210:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_210.png
+    char: '\ue255'
+
+  hud:panel_212:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_212.png
+    char: '\ue256'
+
+  hud:panel_214:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_214.png
+    char: '\ue257'
+
+  hud:panel_216:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_216.png
+    char: '\ue258'
+
+  hud:panel_218:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_218.png
+    char: '\ue259'
+
+  hud:panel_220:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_220.png
+    char: '\ue25a'
+
+  hud:panel_222:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_222.png
+    char: '\ue25b'
+
+  hud:panel_224:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_224.png
+    char: '\ue25c'
+
+  hud:panel_226:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_226.png
+    char: '\ue25d'
+
+  hud:panel_228:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_228.png
+    char: '\ue25e'
+
+  hud:panel_230:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_230.png
+    char: '\ue25f'
+
+  hud:panel_232:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_232.png
+    char: '\ue260'
+
+  hud:panel_234:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_234.png
+    char: '\ue261'
+
+  hud:panel_236:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_236.png
+    char: '\ue262'
+
+  hud:panel_238:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_238.png
+    char: '\ue263'
+
+  hud:panel_240:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_240.png
+    char: '\ue264'
+
+  hud:panel_242:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_242.png
+    char: '\ue265'
+
+  hud:panel_244:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_244.png
+    char: '\ue266'
+
+  hud:panel_246:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_246.png
+    char: '\ue267'
+
+  hud:panel_248:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_248.png
+    char: '\ue268'
+
+  hud:panel_250:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_250.png
+    char: '\ue269'
+
+  hud:panel_252:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_252.png
+    char: '\ue26a'
+
+  hud:panel_254:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_254.png
+    char: '\ue26b'
+
+  hud:panel_256:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_256.png
+    char: '\ue26c'
+
+  hud:panel_258:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_258.png
+    char: '\ue26d'
+
+  hud:panel_260:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_260.png
+    char: '\ue26e'
+
+  hud:panel_262:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_262.png
+    char: '\ue26f'
+
+  hud:panel_264:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_264.png
+    char: '\ue270'
+
+  hud:panel_266:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_266.png
+    char: '\ue271'
+
+  hud:panel_268:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_268.png
+    char: '\ue272'
+
+  hud:panel_270:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_270.png
+    char: '\ue273'
+
+  hud:panel_272:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_272.png
+    char: '\ue274'
+
+  hud:panel_274:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_274.png
+    char: '\ue275'
+
+  hud:panel_276:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_276.png
+    char: '\ue276'
+
+  hud:panel_278:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_278.png
+    char: '\ue277'
+
+  hud:panel_280:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_280.png
+    char: '\ue278'
+
+  hud:panel_282:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_282.png
+    char: '\ue279'
+
+  hud:panel_284:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_284.png
+    char: '\ue27a'
+
+  hud:panel_286:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_286.png
+    char: '\ue27b'
+
+  hud:panel_288:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_288.png
+    char: '\ue27c'
+
+  hud:panel_290:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_290.png
+    char: '\ue27d'
+
+  hud:panel_292:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_292.png
+    char: '\ue27e'
+
+  hud:panel_294:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_294.png
+    char: '\ue27f'
+
+  hud:panel_296:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_296.png
+    char: '\ue280'
+
+  hud:panel_298:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_298.png
+    char: '\ue281'
+
+  hud:panel_300:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_300.png
+    char: '\ue282'
+
+  hud:panel_302:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_302.png
+    char: '\ue283'
+
+  hud:panel_304:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_304.png
+    char: '\ue284'
+
+  hud:panel_306:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_306.png
+    char: '\ue285'
+
+  hud:panel_308:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_308.png
+    char: '\ue286'
+
+  hud:panel_310:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_310.png
+    char: '\ue287'
+
+  hud:panel_312:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_312.png
+    char: '\ue288'
+
+  hud:panel_314:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_314.png
+    char: '\ue289'
+
+  hud:panel_316:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_316.png
+    char: '\ue28a'
+
+  hud:panel_318:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_318.png
+    char: '\ue28b'
+
+  hud:panel_320:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_320.png
+    char: '\ue28c'
+
+  hud:panel_322:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_322.png
+    char: '\ue28d'
+
+  hud:panel_324:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_324.png
+    char: '\ue28e'
+
+  hud:panel_326:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_326.png
+    char: '\ue28f'
+
+  hud:panel_328:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_328.png
+    char: '\ue290'
+
+  hud:panel_330:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_330.png
+    char: '\ue291'
+
+  hud:panel_332:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_332.png
+    char: '\ue292'
+
+  hud:panel_334:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_334.png
+    char: '\ue293'
+
+  hud:panel_336:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_336.png
+    char: '\ue294'
+
+  hud:panel_338:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_338.png
+    char: '\ue295'
+
+  hud:panel_340:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_340.png
+    char: '\ue296'
+
+  hud:panel_342:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_342.png
+    char: '\ue297'
+
+  hud:panel_344:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_344.png
+    char: '\ue298'
+
+  hud:panel_346:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_346.png
+    char: '\ue299'
+
+  hud:panel_348:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_348.png
+    char: '\ue29a'
+
+  hud:panel_350:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_350.png
+    char: '\ue29b'
+
+  hud:panel_352:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_352.png
+    char: '\ue29c'
+
+  hud:panel_354:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_354.png
+    char: '\ue29d'
+
+  hud:panel_356:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_356.png
+    char: '\ue29e'
+
+  hud:panel_358:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_358.png
+    char: '\ue29f'
+
+  hud:panel_360:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_360.png
+    char: '\ue2a0'
+
+  hud:panel_362:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_362.png
+    char: '\ue2a1'
+
+  hud:panel_364:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_364.png
+    char: '\ue2a2'
+
+  hud:panel_366:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_366.png
+    char: '\ue2a3'
+
+  hud:panel_368:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_368.png
+    char: '\ue2a4'
+
+  hud:panel_370:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_370.png
+    char: '\ue2a5'
+
+  hud:panel_372:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_372.png
+    char: '\ue2a6'
+
+  hud:panel_374:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_374.png
+    char: '\ue2a7'
+
+  hud:panel_376:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_376.png
+    char: '\ue2a8'
+
+  hud:panel_378:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_378.png
+    char: '\ue2a9'
+
+  hud:panel_380:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_380.png
+    char: '\ue2aa'
+
+  hud:panel_382:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_382.png
+    char: '\ue2ab'
+
+  hud:panel_384:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_384.png
+    char: '\ue2ac'
+
+  hud:panel_386:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_386.png
+    char: '\ue2ad'
+
+  hud:panel_388:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_388.png
+    char: '\ue2ae'
+
+  hud:panel_390:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_390.png
+    char: '\ue2af'
+
+  hud:panel_392:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_392.png
+    char: '\ue2b0'
+
+  hud:panel_394:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_394.png
+    char: '\ue2b1'
+
+  hud:panel_396:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_396.png
+    char: '\ue2b2'
+
+  hud:panel_398:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_398.png
+    char: '\ue2b3'
+
+  hud:panel_400:
+    height: 16
+    ascent: 11
+    font: hud:hud
+    file: hud:font/hud/panel/panel_400.png
+    char: '\ue2b4'
