@@ -1,6 +1,6 @@
 # HUD Icons & Panels for CraftEngine
 
-按用户提供的 HUD 截图重绘的 CraftEngine 图像资源包：金色时钟、银色定位徽章、白色云朵（雨天）、**整块预渲染的圆角面板**，以及给 `InfoHud` 插件用的全透明 PINK BossBar 贴图。适用于 **Minecraft 26.3**（Paper/Purpur）上的 CraftEngine。
+按用户提供的 HUD 截图重绘的 CraftEngine 图像资源包：金色时钟、银色定位徽章、白色云朵（雨天）、**整块预渲染的圆角面板**，以及给 `InfoHud` 插件用的全透明 PINK BossBar 贴图。适用于 **Minecraft 26.3 / 26.4**（Paper/Purpur）上的 CraftEngine。
 
 ## 目录结构
 
@@ -51,7 +51,7 @@ hud-icons/
 - **每个宽度一张完整面板图**：`panel_040.png` 到 `panel_400.png`，步长 2px；
 - 每张图对应一个字形，字符从 `\uE200`（40px）到 `\uE2B4`（400px），`height: 16, ascent: 11`；
 - 插件按文字估算宽度选一个字形，**完全不拼接**，advance 就是整块面板宽度；
-- 面板样式：60% 黑（alpha 150）、圆角 3px、16px 高，从屏幕顶部 `y=0` 开始，文字在 `y=3..11`。
+- 面板样式：**2.5.0 起全透明**（原 60% 黑底圆角已按需求移除，只剩布局占位），16px 高，从屏幕顶部 `y=0` 开始，文字在 `y=3..11`。
 
 `configuration/panels.yml` 由 `tools/generate_panels_config.py` 生成，**不要手工改 char 顺序**，否则插件对不上。
 
@@ -64,7 +64,7 @@ hud-icons/
 
 ## 配套 InfoHud 插件
 
-`InfoHud/26.3/dist/InfoHud-1.2.0-26.3.jar`：
+`InfoHud/26.4/dist/InfoHud-1.3.0-26.4.jar`：
 
 ```text
 /ih reload    重载配置（op）
@@ -74,11 +74,11 @@ hud-icons/
 
 插件只用 `hud:hud` / `hud:spaces` 字体字符，不调用 CraftEngine API；资源包由 CE 正常下发即可。
 
-## 26.3 说明
+## 26.3 / 26.4 说明
 
 - 资源包格式由 CraftEngine 按服务端版本生成，本包不含 `pack.mcmeta`，不绑定 `pack_format` 数字。
 - 贴图 1:1 像素画，无平滑缩放。
-- 需要 CE 版本本身支持 26.3；包内配置没有版本选择器。
+- 需要 CE 版本本身支持对应服务端版本（26.3 / 26.4）；包内配置没有版本选择器。
 
 ## 限制
 

@@ -94,4 +94,4 @@ python tools/make_preview.py            # 生成 preview/ 预览
 python tools/build_pack.py              # 重建 dist 自托管文件夹与 zip
 ```
 
-图标从 `reference/hud.png` 按 1:1 像素提取并补 1px 黑描边；面板由脚本绘制。依赖 Pillow，`extract_icons.py` 额外依赖 NumPy。
+图标从 `reference/hud.png` 按 1:1 像素提取，不重建描边（2026-12-14 起去掉外圈黑边，只保留原图可见像素）；面板由脚本绘制。依赖 Pillow，`extract_icons.py` 额外依赖 NumPy 与 SciPy。
