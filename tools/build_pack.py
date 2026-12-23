@@ -4,14 +4,53 @@ import shutil
 import zipfile
 from pathlib import Path
 
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 CE = DIST / "ce-resources" / "hud-icons"
-VERSION = "2.5.0"
+VERSION = "2.5.1"
 ZIP = DIST / f"hud-icons-CE-{VERSION}.zip"
+
+TEX = ROOT / "resourcepack" / "assets" / "hud" / "textures" / "font" / "hud"
+ICONS = ("clock", "location", "weather")
+PANEL_MIN, PANEL_MAX, PANEL_STEP = 40, 400, 2
+
+
+def vanilla_advance(path: Path) -> int:
+    """Replicates vanilla BitmapProvider: rightmost non-zero column + 1."""
+    image = Image.open(path).convert("RGBA")
+    pixels = image.load()
+    width, height = image.size
+    for x in range(width - 1, -1, -1):
+        for y in range(height):
+            if pixels[x, y][3] != 0:
+                return x + 1 + 1
+    return 1
+
+
+def check_advances() -> None:
+    """Every glyph must advance exactly as the InfoHud layout expects.
+
+    Vanilla derives a bitmap glyph's advance from the rightmost column that has
+    a non-zero pixel. The alpha=1 sentinel pixels keep transparent panels at
+    width+1 and icons at 17px; without them the HUD collapses (2.5.0).
+    """
+    for name in ICONS:
+        advance = vanilla_advance(TEX / f"{name}.png")
+        if advance != 17:
+            raise SystemExit(f"{name}.png advances {advance}px, expected 17px")
+    for width in range(PANEL_MIN, PANEL_MAX + 1, PANEL_STEP):
+        path = TEX / "panel" / f"panel_{width:03d}.png"
+        advance = vanilla_advance(path)
+        if advance != width + 1:
+            raise SystemExit(f"{path.name} advances {advance}px, expected {width + 1}px")
+    print("advance check: icons 17px, panels width+1 (all OK)")
 
 
 def main():
+    check_advances()
+
     if CE.exists():
         shutil.rmtree(CE)
     CE.mkdir(parents=True)

@@ -35,6 +35,13 @@ def extract(image: Image.Image, x0: int, y0: int, threshold: int = 55) -> Image.
     # dark glass / clock-hands interior: keep it opaque so it does not depend
     # on whatever background the HUD is drawn over
     out[holes] = (38, 38, 38, 255)
+    # Advance sentinel: vanilla bitmap fonts take the advance from the
+    # rightmost non-zero pixel column (+1). The transparent margins around the
+    # icon art would otherwise shorten it to 13-14px instead of 16px+1. This
+    # white alpha=1 pixel in the last column is invisible (1/255) and fixes the
+    # advance at 17px, matching the plugin's icon-width assumption.
+    assert out[15, 15, 3] == 0, "sentinel cell overlaps icon art"
+    out[15, 15] = (255, 255, 255, 1)
     return Image.fromarray(out, "RGBA")
 
 
